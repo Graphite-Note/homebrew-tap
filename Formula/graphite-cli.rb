@@ -1,8 +1,8 @@
 class GraphiteCli < Formula
   desc "Check and change Obsidian and Graphite vaults"
   homepage "https://github.com/Graphite-Note/Graphite"
-  url "https://github.com/Graphite-Note/Graphite/releases/download/graphite-cli-0.1.0/graphite-cli-0.1.0.zip"
-  sha256 "bb3045997d1d9e746a1283b4aa57ce86c44548706fb9de4bc5c2722d6d321611"
+  url "https://github.com/Graphite-Note/Graphite/releases/download/graphite-cli-0.1.1/graphite-cli-0.1.1.zip"
+  sha256 "cac6989368e5d3546da2ba46ef18e8a408c6ddfcfe70f290eff321486c6b1812"
   license "Apache-2.0"
 
   livecheck do
